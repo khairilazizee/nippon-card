@@ -1,0 +1,32 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model nipponCard {
+  id          String  @id
+  jlpt        String // "n5"
+  type        String? // "noun" | "verb" | "i-adj" | "na-adj" | "phrase"
+  kana        String
+  romaji      String
+  translation String
+  picture     String?
+
+  // Optional “both formats” for verbs (and can be null for nouns/adjectives)
+  politeKana   String?
+  politeRomaji String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([jlpt])
+  @@index([kana])
+  @@index([romaji])
+}

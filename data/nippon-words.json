@@ -1,0 +1,1633 @@
+[
+  {
+    "id": "w0001",
+    "tag": "n5",
+    "kana": "わたし",
+    "romaji": "watashi",
+    "translation": "I; me",
+    "picture": "/images/words/w0001.png"
+  },
+  {
+    "id": "w0002",
+    "tag": "n5",
+    "kana": "あなた",
+    "romaji": "anata",
+    "translation": "you",
+    "picture": "/images/words/w0002.png"
+  },
+  {
+    "id": "w0003",
+    "tag": "n5",
+    "kana": "ひと",
+    "romaji": "hito",
+    "translation": "person",
+    "picture": "/images/words/w0003.png"
+  },
+  {
+    "id": "w0004",
+    "tag": "n5",
+    "kana": "ともだち",
+    "romaji": "tomodachi",
+    "translation": "friend",
+    "picture": "/images/words/w0004.png"
+  },
+  {
+    "id": "w0005",
+    "tag": "n5",
+    "kana": "せんせい",
+    "romaji": "sensei",
+    "translation": "teacher",
+    "picture": "/images/words/w0005.png"
+  },
+  {
+    "id": "w0006",
+    "tag": "n5",
+    "kana": "がくせい",
+    "romaji": "gakusei",
+    "translation": "student",
+    "picture": "/images/words/w0006.png"
+  },
+  {
+    "id": "w0007",
+    "tag": "n5",
+    "kana": "かぞく",
+    "romaji": "kazoku",
+    "translation": "family",
+    "picture": "/images/words/w0007.png"
+  },
+  {
+    "id": "w0008",
+    "tag": "n5",
+    "kana": "ちち",
+    "romaji": "chichi",
+    "translation": "(my) father",
+    "picture": "/images/words/w0008.png"
+  },
+  {
+    "id": "w0009",
+    "tag": "n5",
+    "kana": "はは",
+    "romaji": "haha",
+    "translation": "(my) mother",
+    "picture": "/images/words/w0009.png"
+  },
+  {
+    "id": "w0010",
+    "tag": "n5",
+    "kana": "あに",
+    "romaji": "ani",
+    "translation": "(my) older brother",
+    "picture": "/images/words/w0010.png"
+  },
+  {
+    "id": "w0011",
+    "tag": "n5",
+    "kana": "あね",
+    "romaji": "ane",
+    "translation": "(my) older sister",
+    "picture": "/images/words/w0011.png"
+  },
+  {
+    "id": "w0012",
+    "tag": "n5",
+    "kana": "おとうと",
+    "romaji": "otouto",
+    "translation": "(my) younger brother",
+    "picture": "/images/words/w0012.png"
+  },
+  {
+    "id": "w0013",
+    "tag": "n5",
+    "kana": "いもうと",
+    "romaji": "imouto",
+    "translation": "(my) younger sister",
+    "picture": "/images/words/w0013.png"
+  },
+
+  {
+    "id": "w0014",
+    "tag": "n5",
+    "kana": "ねこ",
+    "romaji": "neko",
+    "translation": "cat",
+    "picture": "/images/words/w0014.png"
+  },
+  {
+    "id": "w0015",
+    "tag": "n5",
+    "kana": "いぬ",
+    "romaji": "inu",
+    "translation": "dog",
+    "picture": "/images/words/w0015.png"
+  },
+  {
+    "id": "w0016",
+    "tag": "n5",
+    "kana": "さかな",
+    "romaji": "sakana",
+    "translation": "fish",
+    "picture": "/images/words/w0016.png"
+  },
+
+  {
+    "id": "w0017",
+    "tag": "n5",
+    "kana": "みず",
+    "romaji": "mizu",
+    "translation": "water",
+    "picture": "/images/words/w0017.png"
+  },
+  {
+    "id": "w0018",
+    "tag": "n5",
+    "kana": "おちゃ",
+    "romaji": "ocha",
+    "translation": "tea",
+    "picture": "/images/words/w0018.png"
+  },
+  {
+    "id": "w0019",
+    "tag": "n5",
+    "kana": "こーひー",
+    "romaji": "koohii",
+    "translation": "coffee",
+    "picture": "/images/words/w0019.png"
+  },
+  {
+    "id": "w0020",
+    "tag": "n5",
+    "kana": "ごはん",
+    "romaji": "gohan",
+    "translation": "rice; meal",
+    "picture": "/images/words/w0020.png"
+  },
+  {
+    "id": "w0021",
+    "tag": "n5",
+    "kana": "ぱん",
+    "romaji": "pan",
+    "translation": "bread",
+    "picture": "/images/words/w0021.png"
+  },
+  {
+    "id": "w0022",
+    "tag": "n5",
+    "kana": "たまご",
+    "romaji": "tamago",
+    "translation": "egg",
+    "picture": "/images/words/w0022.png"
+  },
+  {
+    "id": "w0023",
+    "tag": "n5",
+    "kana": "にく",
+    "romaji": "niku",
+    "translation": "meat",
+    "picture": "/images/words/w0023.png"
+  },
+  {
+    "id": "w0024",
+    "tag": "n5",
+    "kana": "やさい",
+    "romaji": "yasai",
+    "translation": "vegetable",
+    "picture": "/images/words/w0024.png"
+  },
+  {
+    "id": "w0025",
+    "tag": "n5",
+    "kana": "くだもの",
+    "romaji": "kudamono",
+    "translation": "fruit",
+    "picture": "/images/words/w0025.png"
+  },
+
+  {
+    "id": "w0026",
+    "tag": "n5",
+    "kana": "いえ",
+    "romaji": "ie",
+    "translation": "house; home",
+    "picture": "/images/words/w0026.png"
+  },
+  {
+    "id": "w0027",
+    "tag": "n5",
+    "kana": "へや",
+    "romaji": "heya",
+    "translation": "room",
+    "picture": "/images/words/w0027.png"
+  },
+  {
+    "id": "w0028",
+    "tag": "n5",
+    "kana": "まど",
+    "romaji": "mado",
+    "translation": "window",
+    "picture": "/images/words/w0028.png"
+  },
+  {
+    "id": "w0029",
+    "tag": "n5",
+    "kana": "とびら",
+    "romaji": "tobira",
+    "translation": "door",
+    "picture": "/images/words/w0029.png"
+  },
+  {
+    "id": "w0030",
+    "tag": "n5",
+    "kana": "つくえ",
+    "romaji": "tsukue",
+    "translation": "desk",
+    "picture": "/images/words/w0030.png"
+  },
+  {
+    "id": "w0031",
+    "tag": "n5",
+    "kana": "いす",
+    "romaji": "isu",
+    "translation": "chair",
+    "picture": "/images/words/w0031.png"
+  },
+  {
+    "id": "w0032",
+    "tag": "n5",
+    "kana": "ほん",
+    "romaji": "hon",
+    "translation": "book",
+    "picture": "/images/words/w0032.png"
+  },
+  {
+    "id": "w0033",
+    "tag": "n5",
+    "kana": "ぺん",
+    "romaji": "pen",
+    "translation": "pen",
+    "picture": "/images/words/w0033.png"
+  },
+  {
+    "id": "w0034",
+    "tag": "n5",
+    "kana": "かばん",
+    "romaji": "kaban",
+    "translation": "bag",
+    "picture": "/images/words/w0034.png"
+  },
+  {
+    "id": "w0035",
+    "tag": "n5",
+    "kana": "でんわ",
+    "romaji": "denwa",
+    "translation": "phone",
+    "picture": "/images/words/w0035.png"
+  },
+
+  {
+    "id": "w0036",
+    "tag": "n5",
+    "kana": "がっこう",
+    "romaji": "gakkou",
+    "translation": "school",
+    "picture": "/images/words/w0036.png"
+  },
+  {
+    "id": "w0037",
+    "tag": "n5",
+    "kana": "だいがく",
+    "romaji": "daigaku",
+    "translation": "university",
+    "picture": "/images/words/w0037.png"
+  },
+  {
+    "id": "w0038",
+    "tag": "n5",
+    "kana": "としょかん",
+    "romaji": "toshokan",
+    "translation": "library",
+    "picture": "/images/words/w0038.png"
+  },
+  {
+    "id": "w0039",
+    "tag": "n5",
+    "kana": "ぎんこう",
+    "romaji": "ginkou",
+    "translation": "bank",
+    "picture": "/images/words/w0039.png"
+  },
+  {
+    "id": "w0040",
+    "tag": "n5",
+    "kana": "びょういん",
+    "romaji": "byouin",
+    "translation": "hospital",
+    "picture": "/images/words/w0040.png"
+  },
+  {
+    "id": "w0041",
+    "tag": "n5",
+    "kana": "みせ",
+    "romaji": "mise",
+    "translation": "shop",
+    "picture": "/images/words/w0041.png"
+  },
+  {
+    "id": "w0042",
+    "tag": "n5",
+    "kana": "えき",
+    "romaji": "eki",
+    "translation": "station",
+    "picture": "/images/words/w0042.png"
+  },
+  {
+    "id": "w0043",
+    "tag": "n5",
+    "kana": "くに",
+    "romaji": "kuni",
+    "translation": "country",
+    "picture": "/images/words/w0043.png"
+  },
+  {
+    "id": "w0044",
+    "tag": "n5",
+    "kana": "まち",
+    "romaji": "machi",
+    "translation": "town; city",
+    "picture": "/images/words/w0044.png"
+  },
+
+  {
+    "id": "w0045",
+    "tag": "n5",
+    "kana": "じかん",
+    "romaji": "jikan",
+    "translation": "time",
+    "picture": "/images/words/w0045.png"
+  },
+  {
+    "id": "w0046",
+    "tag": "n5",
+    "kana": "きょう",
+    "romaji": "kyou",
+    "translation": "today",
+    "picture": "/images/words/w0046.png"
+  },
+  {
+    "id": "w0047",
+    "tag": "n5",
+    "kana": "あした",
+    "romaji": "ashita",
+    "translation": "tomorrow",
+    "picture": "/images/words/w0047.png"
+  },
+  {
+    "id": "w0048",
+    "tag": "n5",
+    "kana": "きのう",
+    "romaji": "kinou",
+    "translation": "yesterday",
+    "picture": "/images/words/w0048.png"
+  },
+  {
+    "id": "w0049",
+    "tag": "n5",
+    "kana": "いま",
+    "romaji": "ima",
+    "translation": "now",
+    "picture": "/images/words/w0049.png"
+  },
+  {
+    "id": "w0050",
+    "tag": "n5",
+    "kana": "あさ",
+    "romaji": "asa",
+    "translation": "morning",
+    "picture": "/images/words/w0050.png"
+  },
+  {
+    "id": "w0051",
+    "tag": "n5",
+    "kana": "ひる",
+    "romaji": "hiru",
+    "translation": "daytime; noon",
+    "picture": "/images/words/w0051.png"
+  },
+  {
+    "id": "w0052",
+    "tag": "n5",
+    "kana": "よる",
+    "romaji": "yoru",
+    "translation": "night",
+    "picture": "/images/words/w0052.png"
+  },
+  {
+    "id": "w0053",
+    "tag": "n5",
+    "kana": "きょうしつ",
+    "romaji": "kyoushitsu",
+    "translation": "classroom",
+    "picture": "/images/words/w0053.png"
+  },
+
+  {
+    "id": "w0054",
+    "tag": "n5",
+    "kana": "いち",
+    "romaji": "ichi",
+    "translation": "one",
+    "picture": "/images/words/w0054.png"
+  },
+  {
+    "id": "w0055",
+    "tag": "n5",
+    "kana": "に",
+    "romaji": "ni",
+    "translation": "two",
+    "picture": "/images/words/w0055.png"
+  },
+  {
+    "id": "w0056",
+    "tag": "n5",
+    "kana": "さん",
+    "romaji": "san",
+    "translation": "three",
+    "picture": "/images/words/w0056.png"
+  },
+  {
+    "id": "w0057",
+    "tag": "n5",
+    "kana": "よん",
+    "romaji": "yon",
+    "translation": "four",
+    "picture": "/images/words/w0057.png"
+  },
+  {
+    "id": "w0058",
+    "tag": "n5",
+    "kana": "ご",
+    "romaji": "go",
+    "translation": "five",
+    "picture": "/images/words/w0058.png"
+  },
+  {
+    "id": "w0059",
+    "tag": "n5",
+    "kana": "ろく",
+    "romaji": "roku",
+    "translation": "six",
+    "picture": "/images/words/w0059.png"
+  },
+  {
+    "id": "w0060",
+    "tag": "n5",
+    "kana": "なな",
+    "romaji": "nana",
+    "translation": "seven",
+    "picture": "/images/words/w0060.png"
+  },
+  {
+    "id": "w0061",
+    "tag": "n5",
+    "kana": "はち",
+    "romaji": "hachi",
+    "translation": "eight",
+    "picture": "/images/words/w0061.png"
+  },
+  {
+    "id": "w0062",
+    "tag": "n5",
+    "kana": "きゅう",
+    "romaji": "kyuu",
+    "translation": "nine",
+    "picture": "/images/words/w0062.png"
+  },
+  {
+    "id": "w0063",
+    "tag": "n5",
+    "kana": "じゅう",
+    "romaji": "juu",
+    "translation": "ten",
+    "picture": "/images/words/w0063.png"
+  },
+
+  {
+    "id": "w0064",
+    "tag": "n5",
+    "kana": "たべる",
+    "romaji": "taberu",
+    "translation": "to eat",
+    "picture": "/images/words/w0064.png"
+  },
+  {
+    "id": "w0065",
+    "tag": "n5",
+    "kana": "のむ",
+    "romaji": "nomu",
+    "translation": "to drink",
+    "picture": "/images/words/w0065.png"
+  },
+  {
+    "id": "w0066",
+    "tag": "n5",
+    "kana": "みる",
+    "romaji": "miru",
+    "translation": "to see; to watch",
+    "picture": "/images/words/w0066.png"
+  },
+  {
+    "id": "w0067",
+    "tag": "n5",
+    "kana": "きく",
+    "romaji": "kiku",
+    "translation": "to listen; to ask",
+    "picture": "/images/words/w0067.png"
+  },
+  {
+    "id": "w0068",
+    "tag": "n5",
+    "kana": "はなす",
+    "romaji": "hanasu",
+    "translation": "to speak; to talk",
+    "picture": "/images/words/w0068.png"
+  },
+  {
+    "id": "w0069",
+    "tag": "n5",
+    "kana": "よむ",
+    "romaji": "yomu",
+    "translation": "to read",
+    "picture": "/images/words/w0069.png"
+  },
+  {
+    "id": "w0070",
+    "tag": "n5",
+    "kana": "かく",
+    "romaji": "kaku",
+    "translation": "to write; to draw",
+    "picture": "/images/words/w0070.png"
+  },
+  {
+    "id": "w0071",
+    "tag": "n5",
+    "kana": "いく",
+    "romaji": "iku",
+    "translation": "to go",
+    "picture": "/images/words/w0071.png"
+  },
+  {
+    "id": "w0072",
+    "tag": "n5",
+    "kana": "くる",
+    "romaji": "kuru",
+    "translation": "to come",
+    "picture": "/images/words/w0072.png"
+  },
+  {
+    "id": "w0073",
+    "tag": "n5",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "translation": "to return; to go home",
+    "picture": "/images/words/w0073.png"
+  },
+
+  {
+    "id": "w0074",
+    "tag": "n5",
+    "kana": "する",
+    "romaji": "suru",
+    "translation": "to do",
+    "picture": "/images/words/w0074.png"
+  },
+  {
+    "id": "w0075",
+    "tag": "n5",
+    "kana": "ある",
+    "romaji": "aru",
+    "translation": "to exist (inanimate)",
+    "picture": "/images/words/w0075.png"
+  },
+  {
+    "id": "w0076",
+    "tag": "n5",
+    "kana": "いる",
+    "romaji": "iru",
+    "translation": "to exist (animate)",
+    "picture": "/images/words/w0076.png"
+  },
+  {
+    "id": "w0077",
+    "tag": "n5",
+    "kana": "ねる",
+    "romaji": "neru",
+    "translation": "to sleep",
+    "picture": "/images/words/w0077.png"
+  },
+  {
+    "id": "w0078",
+    "tag": "n5",
+    "kana": "おきる",
+    "romaji": "okiru",
+    "translation": "to wake up; to get up",
+    "picture": "/images/words/w0078.png"
+  },
+  {
+    "id": "w0079",
+    "tag": "n5",
+    "kana": "はたらく",
+    "romaji": "hataraku",
+    "translation": "to work",
+    "picture": "/images/words/w0079.png"
+  },
+  {
+    "id": "w0080",
+    "tag": "n5",
+    "kana": "やすむ",
+    "romaji": "yasumu",
+    "translation": "to rest; to be absent",
+    "picture": "/images/words/w0080.png"
+  },
+
+  {
+    "id": "w0081",
+    "tag": "n5",
+    "kana": "いそがしい",
+    "romaji": "isogashii",
+    "translation": "busy",
+    "picture": "/images/words/w0081.png"
+  },
+  {
+    "id": "w0082",
+    "tag": "n5",
+    "kana": "ひま",
+    "romaji": "hima",
+    "translation": "free time; not busy",
+    "picture": "/images/words/w0082.png"
+  },
+  {
+    "id": "w0083",
+    "tag": "n5",
+    "kana": "おおきい",
+    "romaji": "ookii",
+    "translation": "big",
+    "picture": "/images/words/w0083.png"
+  },
+  {
+    "id": "w0084",
+    "tag": "n5",
+    "kana": "ちいさい",
+    "romaji": "chiisai",
+    "translation": "small",
+    "picture": "/images/words/w0084.png"
+  },
+  {
+    "id": "w0085",
+    "tag": "n5",
+    "kana": "あたらしい",
+    "romaji": "atarashii",
+    "translation": "new",
+    "picture": "/images/words/w0085.png"
+  },
+  {
+    "id": "w0086",
+    "tag": "n5",
+    "kana": "ふるい",
+    "romaji": "furui",
+    "translation": "old (thing)",
+    "picture": "/images/words/w0086.png"
+  },
+  {
+    "id": "w0087",
+    "tag": "n5",
+    "kana": "いい",
+    "romaji": "ii",
+    "translation": "good",
+    "picture": "/images/words/w0087.png"
+  },
+  {
+    "id": "w0088",
+    "tag": "n5",
+    "kana": "わるい",
+    "romaji": "warui",
+    "translation": "bad",
+    "picture": "/images/words/w0088.png"
+  },
+  {
+    "id": "w0089",
+    "tag": "n5",
+    "kana": "あつい",
+    "romaji": "atsui",
+    "translation": "hot (weather/object)",
+    "picture": "/images/words/w0089.png"
+  },
+  {
+    "id": "w0090",
+    "tag": "n5",
+    "kana": "さむい",
+    "romaji": "samui",
+    "translation": "cold (weather)",
+    "picture": "/images/words/w0090.png"
+  },
+
+  {
+    "id": "w0091",
+    "tag": "n5",
+    "kana": "たかい",
+    "romaji": "takai",
+    "translation": "high; expensive",
+    "picture": "/images/words/w0091.png"
+  },
+  {
+    "id": "w0092",
+    "tag": "n5",
+    "kana": "やすい",
+    "romaji": "yasui",
+    "translation": "cheap",
+    "picture": "/images/words/w0092.png"
+  },
+  {
+    "id": "w0093",
+    "tag": "n5",
+    "kana": "はやい",
+    "romaji": "hayai",
+    "translation": "early; fast",
+    "picture": "/images/words/w0093.png"
+  },
+  {
+    "id": "w0094",
+    "tag": "n5",
+    "kana": "おそい",
+    "romaji": "osoi",
+    "translation": "late; slow",
+    "picture": "/images/words/w0094.png"
+  },
+  {
+    "id": "w0095",
+    "tag": "n5",
+    "kana": "あかい",
+    "romaji": "akai",
+    "translation": "red",
+    "picture": "/images/words/w0095.png"
+  },
+  {
+    "id": "w0096",
+    "tag": "n5",
+    "kana": "あおい",
+    "romaji": "aoi",
+    "translation": "blue",
+    "picture": "/images/words/w0096.png"
+  },
+  {
+    "id": "w0097",
+    "tag": "n5",
+    "kana": "しろい",
+    "romaji": "shiroi",
+    "translation": "white",
+    "picture": "/images/words/w0097.png"
+  },
+  {
+    "id": "w0098",
+    "tag": "n5",
+    "kana": "くろい",
+    "romaji": "kuroi",
+    "translation": "black",
+    "picture": "/images/words/w0098.png"
+  },
+  {
+    "id": "w0099",
+    "tag": "n5",
+    "kana": "おもしろい",
+    "romaji": "omoshiroi",
+    "translation": "interesting; funny",
+    "picture": "/images/words/w0099.png"
+  },
+  {
+    "id": "w0100",
+    "tag": "n5",
+    "kana": "つまらない",
+    "romaji": "tsumaranai",
+    "translation": "boring",
+    "picture": "/images/words/w0100.png"
+  },
+
+  {
+    "id": "w0101",
+    "tag": "n5",
+    "kana": "すき",
+    "romaji": "suki",
+    "translation": "like (na-adj)",
+    "picture": "/images/words/w0101.png"
+  },
+  {
+    "id": "w0102",
+    "tag": "n5",
+    "kana": "きらい",
+    "romaji": "kirai",
+    "translation": "dislike (na-adj)",
+    "picture": "/images/words/w0102.png"
+  },
+  {
+    "id": "w0103",
+    "tag": "n5",
+    "kana": "じょうず",
+    "romaji": "jouzu",
+    "translation": "skillful; good at",
+    "picture": "/images/words/w0103.png"
+  },
+  {
+    "id": "w0104",
+    "tag": "n5",
+    "kana": "へた",
+    "romaji": "heta",
+    "translation": "poor at",
+    "picture": "/images/words/w0104.png"
+  },
+  {
+    "id": "w0105",
+    "tag": "n5",
+    "kana": "げんき",
+    "romaji": "genki",
+    "translation": "healthy; energetic",
+    "picture": "/images/words/w0105.png"
+  },
+
+  {
+    "id": "w0106",
+    "tag": "n5",
+    "kana": "これ",
+    "romaji": "kore",
+    "translation": "this",
+    "picture": "/images/words/w0106.png"
+  },
+  {
+    "id": "w0107",
+    "tag": "n5",
+    "kana": "それ",
+    "romaji": "sore",
+    "translation": "that",
+    "picture": "/images/words/w0107.png"
+  },
+  {
+    "id": "w0108",
+    "tag": "n5",
+    "kana": "あれ",
+    "romaji": "are",
+    "translation": "that (over there)",
+    "picture": "/images/words/w0108.png"
+  },
+  {
+    "id": "w0109",
+    "tag": "n5",
+    "kana": "ここ",
+    "romaji": "koko",
+    "translation": "here",
+    "picture": "/images/words/w0109.png"
+  },
+  {
+    "id": "w0110",
+    "tag": "n5",
+    "kana": "そこ",
+    "romaji": "soko",
+    "translation": "there",
+    "picture": "/images/words/w0110.png"
+  },
+  {
+    "id": "w0111",
+    "tag": "n5",
+    "kana": "あそこ",
+    "romaji": "asoko",
+    "translation": "over there",
+    "picture": "/images/words/w0111.png"
+  },
+
+  {
+    "id": "w0112",
+    "tag": "n5",
+    "kana": "これから",
+    "romaji": "korekara",
+    "translation": "from now; after this",
+    "picture": "/images/words/w0112.png"
+  },
+  {
+    "id": "w0113",
+    "tag": "n5",
+    "kana": "いつ",
+    "romaji": "itsu",
+    "translation": "when",
+    "picture": "/images/words/w0113.png"
+  },
+  {
+    "id": "w0114",
+    "tag": "n5",
+    "kana": "どこ",
+    "romaji": "doko",
+    "translation": "where",
+    "picture": "/images/words/w0114.png"
+  },
+  {
+    "id": "w0115",
+    "tag": "n5",
+    "kana": "だれ",
+    "romaji": "dare",
+    "translation": "who",
+    "picture": "/images/words/w0115.png"
+  },
+  {
+    "id": "w0116",
+    "tag": "n5",
+    "kana": "なに",
+    "romaji": "nani",
+    "translation": "what",
+    "picture": "/images/words/w0116.png"
+  },
+  {
+    "id": "w0117",
+    "tag": "n5",
+    "kana": "どうして",
+    "romaji": "doushite",
+    "translation": "why",
+    "picture": "/images/words/w0117.png"
+  },
+
+  {
+    "id": "w0118",
+    "tag": "n5",
+    "kana": "はい",
+    "romaji": "hai",
+    "translation": "yes",
+    "picture": "/images/words/w0118.png"
+  },
+  {
+    "id": "w0119",
+    "tag": "n5",
+    "kana": "いいえ",
+    "romaji": "iie",
+    "translation": "no",
+    "picture": "/images/words/w0119.png"
+  },
+  {
+    "id": "w0120",
+    "tag": "n5",
+    "kana": "ありがとう",
+    "romaji": "arigatou",
+    "translation": "thank you",
+    "picture": "/images/words/w0120.png"
+  },
+  {
+    "id": "w0121",
+    "tag": "n5",
+    "kana": "すみません",
+    "romaji": "sumimasen",
+    "translation": "excuse me; sorry",
+    "picture": "/images/words/w0121.png"
+  },
+  {
+    "id": "w0122",
+    "tag": "n5",
+    "kana": "おねがいします",
+    "romaji": "onegaishimasu",
+    "translation": "please",
+    "picture": "/images/words/w0122.png"
+  },
+
+  {
+    "id": "w0123",
+    "tag": "n5",
+    "kana": "ひだり",
+    "romaji": "hidari",
+    "translation": "left",
+    "picture": "/images/words/w0123.png"
+  },
+  {
+    "id": "w0124",
+    "tag": "n5",
+    "kana": "みぎ",
+    "romaji": "migi",
+    "translation": "right",
+    "picture": "/images/words/w0124.png"
+  },
+  {
+    "id": "w0125",
+    "tag": "n5",
+    "kana": "まえ",
+    "romaji": "mae",
+    "translation": "front; before",
+    "picture": "/images/words/w0125.png"
+  },
+  {
+    "id": "w0126",
+    "tag": "n5",
+    "kana": "うしろ",
+    "romaji": "ushiro",
+    "translation": "behind; back",
+    "picture": "/images/words/w0126.png"
+  },
+  {
+    "id": "w0127",
+    "tag": "n5",
+    "kana": "うえ",
+    "romaji": "ue",
+    "translation": "above; on",
+    "picture": "/images/words/w0127.png"
+  },
+  {
+    "id": "w0128",
+    "tag": "n5",
+    "kana": "した",
+    "romaji": "shita",
+    "translation": "below; under",
+    "picture": "/images/words/w0128.png"
+  },
+  {
+    "id": "w0129",
+    "tag": "n5",
+    "kana": "なか",
+    "romaji": "naka",
+    "translation": "inside",
+    "picture": "/images/words/w0129.png"
+  },
+  {
+    "id": "w0130",
+    "tag": "n5",
+    "kana": "そと",
+    "romaji": "soto",
+    "translation": "outside",
+    "picture": "/images/words/w0130.png"
+  },
+
+  {
+    "id": "w0131",
+    "tag": "n5",
+    "kana": "でんしゃ",
+    "romaji": "densha",
+    "translation": "train",
+    "picture": "/images/words/w0131.png"
+  },
+  {
+    "id": "w0132",
+    "tag": "n5",
+    "kana": "くるま",
+    "romaji": "kuruma",
+    "translation": "car",
+    "picture": "/images/words/w0132.png"
+  },
+  {
+    "id": "w0133",
+    "tag": "n5",
+    "kana": "じてんしゃ",
+    "romaji": "jitensha",
+    "translation": "bicycle",
+    "picture": "/images/words/w0133.png"
+  },
+  {
+    "id": "w0134",
+    "tag": "n5",
+    "kana": "あるく",
+    "romaji": "aruku",
+    "translation": "to walk",
+    "picture": "/images/words/w0134.png"
+  },
+
+  {
+    "id": "w0135",
+    "tag": "n5",
+    "kana": "かう",
+    "romaji": "kau",
+    "translation": "to buy",
+    "picture": "/images/words/w0135.png"
+  },
+  {
+    "id": "w0136",
+    "tag": "n5",
+    "kana": "うる",
+    "romaji": "uru",
+    "translation": "to sell",
+    "picture": "/images/words/w0136.png"
+  },
+  {
+    "id": "w0137",
+    "tag": "n5",
+    "kana": "あける",
+    "romaji": "akeru",
+    "translation": "to open (something)",
+    "picture": "/images/words/w0137.png"
+  },
+  {
+    "id": "w0138",
+    "tag": "n5",
+    "kana": "あく",
+    "romaji": "aku",
+    "translation": "to open (intransitive)",
+    "picture": "/images/words/w0138.png"
+  },
+  {
+    "id": "w0139",
+    "tag": "n5",
+    "kana": "しめる",
+    "romaji": "shimeru",
+    "translation": "to close (something)",
+    "picture": "/images/words/w0139.png"
+  },
+  {
+    "id": "w0140",
+    "tag": "n5",
+    "kana": "しまる",
+    "romaji": "shimaru",
+    "translation": "to close (intransitive)",
+    "picture": "/images/words/w0140.png"
+  },
+
+  {
+    "id": "w0141",
+    "tag": "n5",
+    "kana": "はいる",
+    "romaji": "hairu",
+    "translation": "to enter",
+    "picture": "/images/words/w0141.png"
+  },
+  {
+    "id": "w0142",
+    "tag": "n5",
+    "kana": "でる",
+    "romaji": "deru",
+    "translation": "to leave; to go out",
+    "picture": "/images/words/w0142.png"
+  },
+  {
+    "id": "w0143",
+    "tag": "n5",
+    "kana": "すわる",
+    "romaji": "suwaru",
+    "translation": "to sit",
+    "picture": "/images/words/w0143.png"
+  },
+  {
+    "id": "w0144",
+    "tag": "n5",
+    "kana": "たつ",
+    "romaji": "tatsu",
+    "translation": "to stand",
+    "picture": "/images/words/w0144.png"
+  },
+
+  {
+    "id": "w0145",
+    "tag": "n5",
+    "kana": "あう",
+    "romaji": "au",
+    "translation": "to meet",
+    "picture": "/images/words/w0145.png"
+  },
+  {
+    "id": "w0146",
+    "tag": "n5",
+    "kana": "まつ",
+    "romaji": "matsu",
+    "translation": "to wait",
+    "picture": "/images/words/w0146.png"
+  },
+  {
+    "id": "w0147",
+    "tag": "n5",
+    "kana": "およぐ",
+    "romaji": "oyogu",
+    "translation": "to swim",
+    "picture": "/images/words/w0147.png"
+  },
+  {
+    "id": "w0148",
+    "tag": "n5",
+    "kana": "あそぶ",
+    "romaji": "asobu",
+    "translation": "to play; to hang out",
+    "picture": "/images/words/w0148.png"
+  },
+  {
+    "id": "w0149",
+    "tag": "n5",
+    "kana": "べんきょうする",
+    "romaji": "benkyou suru",
+    "translation": "to study",
+    "picture": "/images/words/w0149.png"
+  },
+
+  {
+    "id": "w0150",
+    "tag": "n5",
+    "kana": "いしゃ",
+    "romaji": "isha",
+    "translation": "doctor",
+    "picture": "/images/words/w0150.png"
+  },
+  {
+    "id": "w0151",
+    "tag": "n5",
+    "kana": "かいしゃ",
+    "romaji": "kaisha",
+    "translation": "company",
+    "picture": "/images/words/w0151.png"
+  },
+  {
+    "id": "w0152",
+    "tag": "n5",
+    "kana": "しごと",
+    "romaji": "shigoto",
+    "translation": "work; job",
+    "picture": "/images/words/w0152.png"
+  },
+
+  {
+    "id": "w0153",
+    "tag": "n5",
+    "kana": "あめ",
+    "romaji": "ame",
+    "translation": "rain",
+    "picture": "/images/words/w0153.png"
+  },
+  {
+    "id": "w0154",
+    "tag": "n5",
+    "kana": "ゆき",
+    "romaji": "yuki",
+    "translation": "snow",
+    "picture": "/images/words/w0154.png"
+  },
+  {
+    "id": "w0155",
+    "tag": "n5",
+    "kana": "てんき",
+    "romaji": "tenki",
+    "translation": "weather",
+    "picture": "/images/words/w0155.png"
+  },
+
+  {
+    "id": "w0156",
+    "tag": "n5",
+    "kana": "はる",
+    "romaji": "haru",
+    "translation": "spring",
+    "picture": "/images/words/w0156.png"
+  },
+  {
+    "id": "w0157",
+    "tag": "n5",
+    "kana": "なつ",
+    "romaji": "natsu",
+    "translation": "summer",
+    "picture": "/images/words/w0157.png"
+  },
+  {
+    "id": "w0158",
+    "tag": "n5",
+    "kana": "あき",
+    "romaji": "aki",
+    "translation": "autumn",
+    "picture": "/images/words/w0158.png"
+  },
+  {
+    "id": "w0159",
+    "tag": "n5",
+    "kana": "ふゆ",
+    "romaji": "fuyu",
+    "translation": "winter",
+    "picture": "/images/words/w0159.png"
+  },
+
+  {
+    "id": "w0160",
+    "tag": "n5",
+    "kana": "げつようび",
+    "romaji": "getsuyoubi",
+    "translation": "Monday",
+    "picture": "/images/words/w0160.png"
+  },
+  {
+    "id": "w0161",
+    "tag": "n5",
+    "kana": "かようび",
+    "romaji": "kayoubi",
+    "translation": "Tuesday",
+    "picture": "/images/words/w0161.png"
+  },
+  {
+    "id": "w0162",
+    "tag": "n5",
+    "kana": "すいようび",
+    "romaji": "suiyoubi",
+    "translation": "Wednesday",
+    "picture": "/images/words/w0162.png"
+  },
+  {
+    "id": "w0163",
+    "tag": "n5",
+    "kana": "もくようび",
+    "romaji": "mokuyoubi",
+    "translation": "Thursday",
+    "picture": "/images/words/w0163.png"
+  },
+  {
+    "id": "w0164",
+    "tag": "n5",
+    "kana": "きんようび",
+    "romaji": "kinyoubi",
+    "translation": "Friday",
+    "picture": "/images/words/w0164.png"
+  },
+  {
+    "id": "w0165",
+    "tag": "n5",
+    "kana": "どようび",
+    "romaji": "doyoubi",
+    "translation": "Saturday",
+    "picture": "/images/words/w0165.png"
+  },
+  {
+    "id": "w0166",
+    "tag": "n5",
+    "kana": "にちようび",
+    "romaji": "nichiyoubi",
+    "translation": "Sunday",
+    "picture": "/images/words/w0166.png"
+  },
+
+  {
+    "id": "w0167",
+    "tag": "n5",
+    "kana": "いくら",
+    "romaji": "ikura",
+    "translation": "how much",
+    "picture": "/images/words/w0167.png"
+  },
+  {
+    "id": "w0168",
+    "tag": "n5",
+    "kana": "たくさん",
+    "romaji": "takusan",
+    "translation": "many; a lot",
+    "picture": "/images/words/w0168.png"
+  },
+  {
+    "id": "w0169",
+    "tag": "n5",
+    "kana": "すこし",
+    "romaji": "sukoshi",
+    "translation": "a little",
+    "picture": "/images/words/w0169.png"
+  },
+
+  {
+    "id": "w0170",
+    "tag": "n5",
+    "kana": "いちにち",
+    "romaji": "ichinichi",
+    "translation": "one day",
+    "picture": "/images/words/w0170.png"
+  },
+  {
+    "id": "w0171",
+    "tag": "n5",
+    "kana": "まいにち",
+    "romaji": "mainichi",
+    "translation": "every day",
+    "picture": "/images/words/w0171.png"
+  },
+  {
+    "id": "w0172",
+    "tag": "n5",
+    "kana": "まいしゅう",
+    "romaji": "maishuu",
+    "translation": "every week",
+    "picture": "/images/words/w0172.png"
+  },
+  {
+    "id": "w0173",
+    "tag": "n5",
+    "kana": "まいげつ",
+    "romaji": "maigetsu",
+    "translation": "every month",
+    "picture": "/images/words/w0173.png"
+  },
+
+  {
+    "id": "w0174",
+    "tag": "n5",
+    "kana": "ひとつ",
+    "romaji": "hitotsu",
+    "translation": "one (generic counter)",
+    "picture": "/images/words/w0174.png"
+  },
+  {
+    "id": "w0175",
+    "tag": "n5",
+    "kana": "ふたつ",
+    "romaji": "futatsu",
+    "translation": "two (generic counter)",
+    "picture": "/images/words/w0175.png"
+  },
+  {
+    "id": "w0176",
+    "tag": "n5",
+    "kana": "みっつ",
+    "romaji": "mittsu",
+    "translation": "three (generic counter)",
+    "picture": "/images/words/w0176.png"
+  },
+
+  {
+    "id": "w0177",
+    "tag": "n5",
+    "kana": "はじめまして",
+    "romaji": "hajimemashite",
+    "translation": "nice to meet you",
+    "picture": "/images/words/w0177.png"
+  },
+  {
+    "id": "w0178",
+    "tag": "n5",
+    "kana": "よろしく",
+    "romaji": "yoroshiku",
+    "translation": "please treat me well",
+    "picture": "/images/words/w0178.png"
+  },
+  {
+    "id": "w0179",
+    "tag": "n5",
+    "kana": "おはよう",
+    "romaji": "ohayou",
+    "translation": "good morning (casual)",
+    "picture": "/images/words/w0179.png"
+  },
+  {
+    "id": "w0180",
+    "tag": "n5",
+    "kana": "こんにちは",
+    "romaji": "konnichiwa",
+    "translation": "hello",
+    "picture": "/images/words/w0180.png"
+  },
+  {
+    "id": "w0181",
+    "tag": "n5",
+    "kana": "こんばんは",
+    "romaji": "konbanwa",
+    "translation": "good evening",
+    "picture": "/images/words/w0181.png"
+  },
+  {
+    "id": "w0182",
+    "tag": "n5",
+    "kana": "おやすみ",
+    "romaji": "oyasumi",
+    "translation": "good night (casual)",
+    "picture": "/images/words/w0182.png"
+  },
+
+  {
+    "id": "w0183",
+    "tag": "n5",
+    "kana": "て",
+    "romaji": "te",
+    "translation": "hand",
+    "picture": "/images/words/w0183.png"
+  },
+  {
+    "id": "w0184",
+    "tag": "n5",
+    "kana": "あし",
+    "romaji": "ashi",
+    "translation": "foot; leg",
+    "picture": "/images/words/w0184.png"
+  },
+  {
+    "id": "w0185",
+    "tag": "n5",
+    "kana": "め",
+    "romaji": "me",
+    "translation": "eye",
+    "picture": "/images/words/w0185.png"
+  },
+  {
+    "id": "w0186",
+    "tag": "n5",
+    "kana": "みみ",
+    "romaji": "mimi",
+    "translation": "ear",
+    "picture": "/images/words/w0186.png"
+  },
+  {
+    "id": "w0187",
+    "tag": "n5",
+    "kana": "くち",
+    "romaji": "kuchi",
+    "translation": "mouth",
+    "picture": "/images/words/w0187.png"
+  },
+
+  {
+    "id": "w0188",
+    "tag": "n5",
+    "kana": "あたま",
+    "romaji": "atama",
+    "translation": "head",
+    "picture": "/images/words/w0188.png"
+  },
+  {
+    "id": "w0189",
+    "tag": "n5",
+    "kana": "からだ",
+    "romaji": "karada",
+    "translation": "body",
+    "picture": "/images/words/w0189.png"
+  },
+
+  {
+    "id": "w0190",
+    "tag": "n5",
+    "kana": "いくつ",
+    "romaji": "ikutsu",
+    "translation": "how many; how old",
+    "picture": "/images/words/w0190.png"
+  },
+  {
+    "id": "w0191",
+    "tag": "n5",
+    "kana": "なまえ",
+    "romaji": "namae",
+    "translation": "name",
+    "picture": "/images/words/w0191.png"
+  },
+  {
+    "id": "w0192",
+    "tag": "n5",
+    "kana": "ことば",
+    "romaji": "kotoba",
+    "translation": "word; language",
+    "picture": "/images/words/w0192.png"
+  },
+  {
+    "id": "w0193",
+    "tag": "n5",
+    "kana": "えいご",
+    "romaji": "eigo",
+    "translation": "English (language)",
+    "picture": "/images/words/w0193.png"
+  },
+  {
+    "id": "w0194",
+    "tag": "n5",
+    "kana": "にほんご",
+    "romaji": "nihongo",
+    "translation": "Japanese (language)",
+    "picture": "/images/words/w0194.png"
+  },
+
+  {
+    "id": "w0195",
+    "tag": "n5",
+    "kana": "わかる",
+    "romaji": "wakaru",
+    "translation": "to understand",
+    "picture": "/images/words/w0195.png"
+  },
+  {
+    "id": "w0196",
+    "tag": "n5",
+    "kana": "しる",
+    "romaji": "shiru",
+    "translation": "to know",
+    "picture": "/images/words/w0196.png"
+  },
+  {
+    "id": "w0197",
+    "tag": "n5",
+    "kana": "おもう",
+    "romaji": "omou",
+    "translation": "to think",
+    "picture": "/images/words/w0197.png"
+  },
+  {
+    "id": "w0198",
+    "tag": "n5",
+    "kana": "ほしい",
+    "romaji": "hoshii",
+    "translation": "want (something)",
+    "picture": "/images/words/w0198.png"
+  },
+  {
+    "id": "w0199",
+    "tag": "n5",
+    "kana": "できる",
+    "romaji": "dekiru",
+    "translation": "can; be able to",
+    "picture": "/images/words/w0199.png"
+  },
+  {
+    "id": "w0200",
+    "tag": "n5",
+    "kana": "だいじょうぶ",
+    "romaji": "daijoubu",
+    "translation": "okay; alright",
+    "picture": "/images/words/w0200.png"
+  }
+]
