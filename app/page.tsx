@@ -70,7 +70,7 @@ export default function Home() {
                 htmlFor="search"
                 className="text-sm font-medium text-zinc-600"
               >
-                Search by romaji and meaning
+                Search by romaji or meaning
               </label>
               <input
                 id="search"
