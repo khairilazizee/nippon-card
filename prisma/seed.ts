@@ -1,8 +1,10 @@
 import "dotenv/config";
 import { PrismaClient } from "@prisma/client";
-import words from "../data/nippon-words.json";
+import n4Words from "../data/n4-words.json";
+import n5Words from "../data/n5-words.json";
 
 const prisma = new PrismaClient();
+const words = [...n5Words, ...n4Words];
 
 type SimpleWord = {
     id: string;

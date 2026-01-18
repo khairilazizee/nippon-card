@@ -1,0 +1,532 @@
+[
+  {
+    "id": "n40001",
+    "tag": "n4",
+    "kana": "けいけん",
+    "romaji": "keiken",
+    "translation": "experience",
+    "picture": "/images/words/n40001.png"
+  },
+  {
+    "id": "n40002",
+    "tag": "n4",
+    "kana": "しゅうかん",
+    "romaji": "shuukan",
+    "translation": "habit; custom",
+    "picture": "/images/words/n40002.png"
+  },
+  {
+    "id": "n40003",
+    "tag": "n4",
+    "kana": "よてい",
+    "romaji": "yotei",
+    "translation": "plan; schedule",
+    "picture": "/images/words/n40003.png"
+  },
+  {
+    "id": "n40004",
+    "tag": "n4",
+    "kana": "りゆう",
+    "romaji": "riyuu",
+    "translation": "reason",
+    "picture": "/images/words/n40004.png"
+  },
+  {
+    "id": "n40005",
+    "tag": "n4",
+    "kana": "きそく",
+    "romaji": "kisoku",
+    "translation": "rule; regulation",
+    "picture": "/images/words/n40005.png"
+  },
+  {
+    "id": "n40006",
+    "tag": "n4",
+    "kana": "せんたく",
+    "romaji": "sentaku",
+    "translation": "choice; selection",
+    "picture": "/images/words/n40006.png"
+  },
+  {
+    "id": "n40007",
+    "tag": "n4",
+    "kana": "れんらく",
+    "romaji": "renraku",
+    "translation": "contact; communication",
+    "picture": "/images/words/n40007.png"
+  },
+  {
+    "id": "n40008",
+    "tag": "n4",
+    "kana": "じゅんび",
+    "romaji": "junbi",
+    "translation": "preparation",
+    "picture": "/images/words/n40008.png"
+  },
+  {
+    "id": "n40009",
+    "tag": "n4",
+    "kana": "しっぱい",
+    "romaji": "shippai",
+    "translation": "failure; mistake",
+    "picture": "/images/words/n40009.png"
+  },
+  {
+    "id": "n40010",
+    "tag": "n4",
+    "kana": "せいこう",
+    "romaji": "seikou",
+    "translation": "success",
+    "picture": "/images/words/n40010.png"
+  },
+  {
+    "id": "n40011",
+    "tag": "n4",
+    "kana": "だいじ",
+    "romaji": "daiji",
+    "translation": "important (na-adj)",
+    "picture": "/images/words/n40011.png"
+  },
+  {
+    "id": "n40012",
+    "tag": "n4",
+    "kana": "ひつよう",
+    "romaji": "hitsuyou",
+    "translation": "necessary (na-adj)",
+    "picture": "/images/words/n40012.png"
+  },
+  {
+    "id": "n40013",
+    "tag": "n4",
+    "kana": "べんり",
+    "romaji": "benri",
+    "translation": "convenient (na-adj)",
+    "picture": "/images/words/n40013.png"
+  },
+  {
+    "id": "n40014",
+    "tag": "n4",
+    "kana": "ふくざつ",
+    "romaji": "fukuzatsu",
+    "translation": "complicated (na-adj)",
+    "picture": "/images/words/n40014.png"
+  },
+  {
+    "id": "n40015",
+    "tag": "n4",
+    "kana": "やさしい",
+    "romaji": "yasashii",
+    "translation": "kind; gentle; easy",
+    "picture": "/images/words/n40015.png"
+  },
+
+  {
+    "id": "n40016",
+    "tag": "n4",
+    "kana": "けいかく",
+    "romaji": "keikaku",
+    "translation": "plan; project",
+    "picture": "/images/words/n40016.png"
+  },
+  {
+    "id": "n40017",
+    "tag": "n4",
+    "kana": "もくひょう",
+    "romaji": "mokuhyou",
+    "translation": "goal; target",
+    "picture": "/images/words/n40017.png"
+  },
+  {
+    "id": "n40018",
+    "tag": "n4",
+    "kana": "けんきゅう",
+    "romaji": "kenkyuu",
+    "translation": "research",
+    "picture": "/images/words/n40018.png"
+  },
+  {
+    "id": "n40019",
+    "tag": "n4",
+    "kana": "しょるい",
+    "romaji": "shorui",
+    "translation": "documents; papers",
+    "picture": "/images/words/n40019.png"
+  },
+  {
+    "id": "n40020",
+    "tag": "n4",
+    "kana": "てつづき",
+    "romaji": "tetsuzuki",
+    "translation": "procedure",
+    "picture": "/images/words/n40020.png"
+  },
+
+  {
+    "id": "n40021",
+    "tag": "n4",
+    "kana": "きかい",
+    "romaji": "kikai",
+    "translation": "machine; opportunity",
+    "picture": "/images/words/n40021.png"
+  },
+  {
+    "id": "n40022",
+    "tag": "n4",
+    "kana": "せいひん",
+    "romaji": "seihin",
+    "translation": "product",
+    "picture": "/images/words/n40022.png"
+  },
+  {
+    "id": "n40023",
+    "tag": "n4",
+    "kana": "こうじょう",
+    "romaji": "koujou",
+    "translation": "factory",
+    "picture": "/images/words/n40023.png"
+  },
+  {
+    "id": "n40024",
+    "tag": "n4",
+    "kana": "ぎじゅつ",
+    "romaji": "gijutsu",
+    "translation": "technology; technique",
+    "picture": "/images/words/n40024.png"
+  },
+  {
+    "id": "n40025",
+    "tag": "n4",
+    "kana": "けいざい",
+    "romaji": "keizai",
+    "translation": "economy",
+    "picture": "/images/words/n40025.png"
+  },
+
+  {
+    "id": "n40026",
+    "tag": "n4",
+    "kana": "せいじ",
+    "romaji": "seiji",
+    "translation": "politics",
+    "picture": "/images/words/n40026.png"
+  },
+  {
+    "id": "n40027",
+    "tag": "n4",
+    "kana": "しゃかい",
+    "romaji": "shakai",
+    "translation": "society",
+    "picture": "/images/words/n40027.png"
+  },
+  {
+    "id": "n40028",
+    "tag": "n4",
+    "kana": "ぶんか",
+    "romaji": "bunka",
+    "translation": "culture",
+    "picture": "/images/words/n40028.png"
+  },
+  {
+    "id": "n40029",
+    "tag": "n4",
+    "kana": "れきし",
+    "romaji": "rekishi",
+    "translation": "history",
+    "picture": "/images/words/n40029.png"
+  },
+  {
+    "id": "n40030",
+    "tag": "n4",
+    "kana": "せかい",
+    "romaji": "sekai",
+    "translation": "world",
+    "picture": "/images/words/n40030.png"
+  },
+
+  {
+    "id": "n40031",
+    "tag": "n4",
+    "kana": "あんしん",
+    "romaji": "anshin",
+    "translation": "relief; peace of mind",
+    "picture": "/images/words/n40031.png"
+  },
+  {
+    "id": "n40032",
+    "tag": "n4",
+    "kana": "しんぱい",
+    "romaji": "shinpai",
+    "translation": "worry",
+    "picture": "/images/words/n40032.png"
+  },
+  {
+    "id": "n40033",
+    "tag": "n4",
+    "kana": "びっくりする",
+    "romaji": "bikkuri suru",
+    "translation": "to be surprised",
+    "picture": "/images/words/n40033.png"
+  },
+  {
+    "id": "n40034",
+    "tag": "n4",
+    "kana": "がっかりする",
+    "romaji": "gakkari suru",
+    "translation": "to feel disappointed",
+    "picture": "/images/words/n40034.png"
+  },
+  {
+    "id": "n40035",
+    "tag": "n4",
+    "kana": "ほっとする",
+    "romaji": "hotto suru",
+    "translation": "to feel relieved",
+    "picture": "/images/words/n40035.png"
+  },
+
+  {
+    "id": "n40036",
+    "tag": "n4",
+    "kana": "ていねい",
+    "romaji": "teinei",
+    "translation": "polite; careful (na-adj)",
+    "picture": "/images/words/n40036.png"
+  },
+  {
+    "id": "n40037",
+    "tag": "n4",
+    "kana": "まじめ",
+    "romaji": "majime",
+    "translation": "serious; diligent (na-adj)",
+    "picture": "/images/words/n40037.png"
+  },
+  {
+    "id": "n40038",
+    "tag": "n4",
+    "kana": "しんせつ",
+    "romaji": "shinsetsu",
+    "translation": "kind (na-adj)",
+    "picture": "/images/words/n40038.png"
+  },
+  {
+    "id": "n40039",
+    "tag": "n4",
+    "kana": "たいせつ",
+    "romaji": "taisetsu",
+    "translation": "important; valuable (na-adj)",
+    "picture": "/images/words/n40039.png"
+  },
+  {
+    "id": "n40040",
+    "tag": "n4",
+    "kana": "ふべん",
+    "romaji": "fuben",
+    "translation": "inconvenient (na-adj)",
+    "picture": "/images/words/n40040.png"
+  },
+
+  {
+    "id": "n40041",
+    "tag": "n4",
+    "kana": "おくれる",
+    "romaji": "okureru",
+    "translation": "to be late; to fall behind",
+    "picture": "/images/words/n40041.png"
+  },
+  {
+    "id": "n40042",
+    "tag": "n4",
+    "kana": "まにあう",
+    "romaji": "maniau",
+    "translation": "to be in time; make it",
+    "picture": "/images/words/n40042.png"
+  },
+  {
+    "id": "n40043",
+    "tag": "n4",
+    "kana": "つづく",
+    "romaji": "tsuzuku",
+    "translation": "to continue",
+    "picture": "/images/words/n40043.png"
+  },
+  {
+    "id": "n40044",
+    "tag": "n4",
+    "kana": "つづける",
+    "romaji": "tsuzukeru",
+    "translation": "to continue (something)",
+    "picture": "/images/words/n40044.png"
+  },
+  {
+    "id": "n40045",
+    "tag": "n4",
+    "kana": "やくそく",
+    "romaji": "yakusoku",
+    "translation": "promise; appointment",
+    "picture": "/images/words/n40045.png"
+  },
+
+  {
+    "id": "n40046",
+    "tag": "n4",
+    "kana": "しゅうり",
+    "romaji": "shuuri",
+    "translation": "repair",
+    "picture": "/images/words/n40046.png"
+  },
+  {
+    "id": "n40047",
+    "tag": "n4",
+    "kana": "こしょう",
+    "romaji": "koshou",
+    "translation": "breakdown; failure",
+    "picture": "/images/words/n40047.png"
+  },
+  {
+    "id": "n40048",
+    "tag": "n4",
+    "kana": "へんこう",
+    "romaji": "henkou",
+    "translation": "change; modification",
+    "picture": "/images/words/n40048.png"
+  },
+  {
+    "id": "n40049",
+    "tag": "n4",
+    "kana": "りよう",
+    "romaji": "riyou",
+    "translation": "use; utilization",
+    "picture": "/images/words/n40049.png"
+  },
+  {
+    "id": "n40050",
+    "tag": "n4",
+    "kana": "せつめい",
+    "romaji": "setsumei",
+    "translation": "explanation",
+    "picture": "/images/words/n40050.png"
+  },
+
+  {
+    "id": "n40051",
+    "tag": "n4",
+    "kana": "けっか",
+    "romaji": "kekka",
+    "translation": "result",
+    "picture": "/images/words/n40051.png"
+  },
+  {
+    "id": "n40052",
+    "tag": "n4",
+    "kana": "げんいん",
+    "romaji": "genin",
+    "translation": "cause",
+    "picture": "/images/words/n40052.png"
+  },
+  {
+    "id": "n40053",
+    "tag": "n4",
+    "kana": "たいど",
+    "romaji": "taido",
+    "translation": "attitude",
+    "picture": "/images/words/n40053.png"
+  },
+  {
+    "id": "n40054",
+    "tag": "n4",
+    "kana": "いけん",
+    "romaji": "iken",
+    "translation": "opinion",
+    "picture": "/images/words/n40054.png"
+  },
+  {
+    "id": "n40055",
+    "tag": "n4",
+    "kana": "そうだん",
+    "romaji": "soudan",
+    "translation": "consultation; advice",
+    "picture": "/images/words/n40055.png"
+  },
+
+  {
+    "id": "n40056",
+    "tag": "n4",
+    "kana": "あんない",
+    "romaji": "annai",
+    "translation": "guidance; information",
+    "picture": "/images/words/n40056.png"
+  },
+  {
+    "id": "n40057",
+    "tag": "n4",
+    "kana": "じこ",
+    "romaji": "jiko",
+    "translation": "accident",
+    "picture": "/images/words/n40057.png"
+  },
+  {
+    "id": "n40058",
+    "tag": "n4",
+    "kana": "ちこく",
+    "romaji": "chikoku",
+    "translation": "lateness",
+    "picture": "/images/words/n40058.png"
+  },
+  {
+    "id": "n40059",
+    "tag": "n4",
+    "kana": "きけん",
+    "romaji": "kiken",
+    "translation": "danger (na-adj)",
+    "picture": "/images/words/n40059.png"
+  },
+  {
+    "id": "n40060",
+    "tag": "n4",
+    "kana": "あんぜん",
+    "romaji": "anzen",
+    "translation": "safe; safety (na-adj)",
+    "picture": "/images/words/n40060.png"
+  },
+
+  {
+    "id": "n40061",
+    "tag": "n4",
+    "kana": "こんかい",
+    "romaji": "konkai",
+    "translation": "this time",
+    "picture": "/images/words/n40061.png"
+  },
+  {
+    "id": "n40062",
+    "tag": "n4",
+    "kana": "こんど",
+    "romaji": "kondo",
+    "translation": "next time; soon",
+    "picture": "/images/words/n40062.png"
+  },
+  {
+    "id": "n40063",
+    "tag": "n4",
+    "kana": "さいきん",
+    "romaji": "saikin",
+    "translation": "recently",
+    "picture": "/images/words/n40063.png"
+  },
+  {
+    "id": "n40064",
+    "tag": "n4",
+    "kana": "だんだん",
+    "romaji": "dandan",
+    "translation": "gradually",
+    "picture": "/images/words/n40064.png"
+  },
+  {
+    "id": "n40065",
+    "tag": "n4",
+    "kana": "やっと",
+    "romaji": "yatto",
+    "translation": "finally",
+    "picture": "/images/words/n40065.png"
+  }
+]

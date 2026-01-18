@@ -1629,5 +1629,125 @@
     "romaji": "daijoubu",
     "translation": "okay; alright",
     "picture": "/images/words/w0200.png"
+  },
+  {
+    "id": "w0201",
+    "tag": "n4",
+    "kana": "けいけん",
+    "romaji": "keiken",
+    "translation": "experience",
+    "picture": "/images/words/w0201.png"
+  },
+  {
+    "id": "w0202",
+    "tag": "n4",
+    "kana": "しゅうかん",
+    "romaji": "shuukan",
+    "translation": "habit; custom",
+    "picture": "/images/words/w0202.png"
+  },
+  {
+    "id": "w0203",
+    "tag": "n4",
+    "kana": "よてい",
+    "romaji": "yotei",
+    "translation": "plan; schedule",
+    "picture": "/images/words/w0203.png"
+  },
+  {
+    "id": "w0204",
+    "tag": "n4",
+    "kana": "りゆう",
+    "romaji": "riyuu",
+    "translation": "reason",
+    "picture": "/images/words/w0204.png"
+  },
+  {
+    "id": "w0205",
+    "tag": "n4",
+    "kana": "きそく",
+    "romaji": "kisoku",
+    "translation": "rule; regulation",
+    "picture": "/images/words/w0205.png"
+  },
+  {
+    "id": "w0206",
+    "tag": "n4",
+    "kana": "せんたく",
+    "romaji": "sentaku",
+    "translation": "choice; selection",
+    "picture": "/images/words/w0206.png"
+  },
+  {
+    "id": "w0207",
+    "tag": "n4",
+    "kana": "れんらく",
+    "romaji": "renraku",
+    "translation": "contact; communication",
+    "picture": "/images/words/w0207.png"
+  },
+  {
+    "id": "w0208",
+    "tag": "n4",
+    "kana": "じゅんび",
+    "romaji": "junbi",
+    "translation": "preparation",
+    "picture": "/images/words/w0208.png"
+  },
+  {
+    "id": "w0209",
+    "tag": "n4",
+    "kana": "しっぱい",
+    "romaji": "shippai",
+    "translation": "failure; mistake",
+    "picture": "/images/words/w0209.png"
+  },
+  {
+    "id": "w0210",
+    "tag": "n4",
+    "kana": "せいこう",
+    "romaji": "seikou",
+    "translation": "success",
+    "picture": "/images/words/w0210.png"
+  },
+  {
+    "id": "w0211",
+    "tag": "n4",
+    "kana": "だいじ",
+    "romaji": "daiji",
+    "translation": "important (na-adj)",
+    "picture": "/images/words/w0211.png"
+  },
+  {
+    "id": "w0212",
+    "tag": "n4",
+    "kana": "ひつよう",
+    "romaji": "hitsuyou",
+    "translation": "necessary (na-adj)",
+    "picture": "/images/words/w0212.png"
+  },
+  {
+    "id": "w0213",
+    "tag": "n4",
+    "kana": "べんり",
+    "romaji": "benri",
+    "translation": "convenient (na-adj)",
+    "picture": "/images/words/w0213.png"
+  },
+  {
+    "id": "w0214",
+    "tag": "n4",
+    "kana": "ふくざつ",
+    "romaji": "fukuzatsu",
+    "translation": "complicated (na-adj)",
+    "picture": "/images/words/w0214.png"
+  },
+  {
+    "id": "w0215",
+    "tag": "n4",
+    "kana": "やさしい",
+    "romaji": "yasashii",
+    "translation": "kind; gentle; easy",
+    "picture": "/images/words/w0215.png"
   }
 ]
